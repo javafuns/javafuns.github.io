@@ -8,9 +8,19 @@ timezone:
 
 plugins:
   - jekyll-svg-viewer
+  - jekyll-paginate
+  - jekyll-github-metadata
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-optional-front-matter
+
+svg_viewer:
+  defaults:
+    height: "75vh"
+    controls_buttons: "zoom_in,zoom_out,center,reset"
 
 # Listing all of categories of Pages (not for Posts)
-page-categories: [linux, git, javascript, python, microservice, docker, kubernetes]
+page-categories: [linux, git, javascript, python, microservice, docker, kubernetes, ancestor]
 
 paginate: 10
 paginate_path: "blog/page:num/"

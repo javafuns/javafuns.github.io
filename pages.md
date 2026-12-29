@@ -97,4 +97,17 @@ permalink: /pages/
       {% endfor %}
     </div>
   </div>
+
+  <div class="page-content-container">
+    <div><h1>Ancestor</h1></div>
+    <div class="content">
+      {% for page in site.pages %}
+        {% if page.categories contains 'ancestor' %}
+          <div>
+            <span><a href="{{ page.url }}" title="{{ page.title }}">{{ page.title }}</a></span>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
 </div>
