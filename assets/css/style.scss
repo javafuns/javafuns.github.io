@@ -103,3 +103,15 @@ a:hover {
 .content h1, .content h2, .content h3, .content h4, .content h5, .content h6 {
   color: #FFF;
 }
+
+/* Isolate inline SVG viewer content from the site's global styles. */
+.svg-viewport svg foreignObject {
+  font-family: initial;
+  font-size: 16px;
+  line-height: normal;
+  color: #000;
+}
+
+.svg-viewport svg foreignObject * {
+  box-sizing: content-box;
+}
