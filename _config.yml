@@ -1,11 +1,11 @@
 theme: jekyll-theme-cayman
 title: Go with Java and Python
 author: "Gavin Zhang"
-description: Code snippet, doc, notes, etc. 
-logo: 
+description: Code snippet, doc, notes, etc.
+logo:
 disqus_shortname:
-markdown:
-timezone:
+markdown: kramdown
+timezone: Asia/Shanghai
 
 sass:
   quiet_deps: true

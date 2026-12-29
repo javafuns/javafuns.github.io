@@ -12,7 +12,7 @@ To run this site on computer, execute 'bundle exec jekyll server'.
 # Thanks
 
 This site is built with help of:
+- https://docs.github.com/zh/pages
 - http://jekyllcn.com/docs/home/
 - https://jekyllrb.com/docs/home/
 - http://jmcglone.com/guides/github-pages/.
-
