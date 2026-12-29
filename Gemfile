@@ -12,7 +12,6 @@ gem 'eventmachine', git: 'https://github.com/eventmachine/eventmachine.git', ref
 group :jekyll_plugins do
   gem 'jekyll-svg-viewer'
   gem 'jekyll-paginate'
-  gem 'jekyll-github-metadata'
   gem 'jekyll-sitemap'
   gem 'jekyll-seo-tag'
   gem 'jekyll-optional-front-matter'

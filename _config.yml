@@ -1,15 +1,18 @@
 theme: jekyll-theme-cayman
 title: Go with Java and Python
+author: "Gavin Zhang"
 description: Code snippet, doc, notes, etc. 
 logo: 
 disqus_shortname:
 markdown:
 timezone:
 
+sass:
+  quiet_deps: true
+
 plugins:
   - jekyll-svg-viewer
   - jekyll-paginate
-  - jekyll-github-metadata
   - jekyll-sitemap
   - jekyll-seo-tag
   - jekyll-optional-front-matter

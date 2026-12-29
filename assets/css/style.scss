@@ -1,6 +1,6 @@
 ---
 ---
-@import "{{ site.theme }}";
+@use "{{ site.theme }}";
 html {
   font-size: 16px;
 }
